@@ -11,7 +11,7 @@ source:
   sha256: bc521a3890da9696f261d443913da76d1e5ac05e8232ac7af0be249424164083
 
 build:
-  number: 0
+  number: 1
   skip:
     - match(python, "<3.12")
   script:
